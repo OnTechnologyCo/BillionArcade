@@ -1,0 +1,31 @@
+{
+  "id": "mini-factory",
+  "title": "미니 팩토리",
+  "description": "컨베이어를 잇고 꼬마 로봇을 출하하세요. 20개 주문과 자유 건설로 만드는 나만의 작은 공장.",
+  "category": "전략",
+  "tags": [
+    "공장 자동화",
+    "경영",
+    "건설"
+  ],
+  "color": "#8edeb0",
+  "added": "2026-09-27",
+  "order": 17,
+  "progress": {
+    "key": "mf_best",
+    "label": "주문 {v}개 완료"
+  },
+  "hidden": false,
+  "version": "1.0.0",
+  "i18n": {
+    "en": {
+      "title": "Mini Factory",
+      "description": "Connect conveyors and ship little robots. Build your factory with 20 orders and a free build mode.",
+      "tags": [
+        "Factory automation",
+        "Management",
+        "Building"
+      ]
+    }
+  }
+}

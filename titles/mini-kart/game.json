@@ -1,0 +1,31 @@
+{
+  "id": "mini-kart",
+  "title": "미니 카트 3D: 드리프트 컵",
+  "description": "석양 해안·붉은 협곡·네온 항구에서 펼치는 3D 레이싱. 드리프트와 부스터로 추월하세요.",
+  "category": "레이싱",
+  "tags": [
+    "3D",
+    "드리프트",
+    "레이싱"
+  ],
+  "color": "#4ab995",
+  "added": "2026-09-26",
+  "order": 16,
+  "progress": {
+    "key": "mk_wins",
+    "label": "우승 {v}회"
+  },
+  "hidden": false,
+  "version": "2.0.0",
+  "i18n": {
+    "en": {
+      "title": "Mini Kart 3D: Drift Cup",
+      "description": "Race along sunset coasts, red canyons and neon harbors. Overtake with drifts and boosts.",
+      "tags": [
+        "3D",
+        "Drift",
+        "Racing"
+      ]
+    }
+  }
+}

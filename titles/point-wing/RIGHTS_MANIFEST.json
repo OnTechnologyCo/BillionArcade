@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "gameId": "point-wing",
+  "gameVersion": "1.0.2",
+  "generatedAt": "2026-10-01T23:50:41.221Z",
+  "scope": "point-wing 1.0.2 exact bundled files; input movement speed reduced to 50%",
+  "projectLicense": "No new public license or waiver granted for project-authored files",
+  "thirdPartyAssets": [],
+  "limitations": [
+    "No external image, model, audio, font or runtime-library files are bundled.",
+    "System fonts are referenced, not redistributed.",
+    "Independent production/provenance record; does not establish global trademark, patent, copyright or regulatory clearance.",
+    "Other arcade games are outside this review. The manifest excludes its own hash."
+  ],
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "bytes": 2906,
+      "sha256": "b7b059f7edc69ae1d081da46a565549b7d455fd0fe078123f86493fcdf59ef9a",
+      "origin": "project-authored",
+      "method": "AI-assisted project interface, vector icon, metadata or production documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced. 1.0.2: input-only movement speed scale or associated version/credits; no third-party assets introduced.",
+      "previousSha256": "7f1ece38ed9730fd535eb89f9ebf987c8c15b22a818cd737f1c298c00d4ef940",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "app.mjs",
+      "bytes": 18861,
+      "sha256": "af8b24a4fa02a8468b3b8ec7e755a205a9f95131b4bfea2527aed2430d75a875",
+      "origin": "project-authored",
+      "method": "AI-assisted independently authored project code",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced. 1.0.2: input-only movement speed scale or associated version/credits; no third-party assets introduced.",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "art.mjs",
+      "bytes": 9399,
+      "sha256": "aa6d0f8a2a8416562b32a10d7ef4360136ac8d534bf5c3fff7f15c68e3d017f1",
+      "origin": "project-authored",
+      "method": "AI-assisted procedural Canvas 2D artwork and animation; original polygon aircraft, terrain, particles and cached effects",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "audio.mjs",
+      "bytes": 5216,
+      "sha256": "6259411f7807750d19d449435a87aec96c837262dbc014ab4c218492e3a05d42",
+      "origin": "project-authored",
+      "method": "AI-assisted WebAudio waveform/noise synthesis and independently composed rhythm; no audio samples",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "cover.png",
+      "bytes": 340801,
+      "sha256": "fd7d0413955a8c3066aade9e9136daaeef050757625b167b6a3a6ddec2f254f8",
+      "origin": "project-authored",
+      "method": "Rendered from this game's independently authored Canvas artwork and interface typography using device system fonts",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "engine.mjs",
+      "bytes": 19043,
+      "sha256": "b8c0371634ab5e63cf96f8e866286932561aaf693e8fb329ea66caa97b87d0ee",
+      "origin": "project-authored",
+      "method": "AI-assisted independently authored project code",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "game.json",
+      "bytes": 752,
+      "sha256": "8b9851b3b83275b087fd80ec866e7c800fc547388e088544725951b9eb5fd9e9",
+      "origin": "project-authored",
+      "method": "AI-assisted project interface, vector icon, metadata or production documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced. 1.0.2: input-only movement speed scale or associated version/credits; no third-party assets introduced.",
+      "previousSha256": "249622b377752236054715e8fb965ed69878ff0c38e5a498e16b27bccc8ec89e",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 6,
+      "sha256": "8c5ff781afa9303693d288e3878957cdaaaef1255580c3fb595de4b5eb9a4d93",
+      "origin": "project-authored",
+      "method": "AI-assisted project interface, vector icon, metadata or production documentation",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7486,
+      "sha256": "950a4bd10880d3a731d5efd603a43e2a92ed7656f28361ef1e3da6edc6ef4383",
+      "origin": "project-authored",
+      "method": "AI-assisted project interface, vector icon, metadata or production documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced. 1.0.2: input-only movement speed scale or associated version/credits; no third-party assets introduced.",
+      "previousSha256": "68f24a8dca05681e590e660dc014b9f11f710497415bd398463ea985dd4a10cf",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "input.mjs",
+      "bytes": 5356,
+      "sha256": "5ef97134ddea366632c61f84742ff43d804440718b0359619467fc121cfdfff5",
+      "origin": "project-authored",
+      "method": "AI-assisted independently authored project code",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced. 1.0.2: input-only movement speed scale or associated version/credits; no third-party assets introduced.",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "render.mjs",
+      "bytes": 14962,
+      "sha256": "4e3fd3cd3fa12f03233412a5d1295e5e531dde48e9b2eb33beccd59af603dcf5",
+      "origin": "project-authored",
+      "method": "AI-assisted procedural Canvas 2D artwork and animation; original polygon aircraft, terrain, particles and cached effects",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "storage.mjs",
+      "bytes": 1480,
+      "sha256": "9bace103d29579654809a667a1a3f95bda6a3183bf7d90c09521fb057663efb4",
+      "origin": "project-authored",
+      "method": "AI-assisted independently authored project code",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "style.css",
+      "bytes": 21484,
+      "sha256": "53650662f967e3da11dcf16159c46049f753e4e09e7f1deac24ab0e311617456",
+      "origin": "project-authored",
+      "method": "AI-assisted project interface, vector icon, metadata or production documentation",
+      "aiAssisted": true,
+      "externalAssetSource": null,
+      "modifications": "1.0.1: independently authored relative floating joystick, lifecycle stop, visual controls or associated interface/metadata updates; no third-party assets introduced.",
+      "source": "Existing private project file and preserved original production record; project-authored; see CREDITS.txt and recorded method",
+      "license": "No new public license or waiver granted for project-authored files"
+    },
+    {
+      "path": "ui/i18n.css",
+      "sha256": "2a1b758adf03b1a729c55ad8503d637ad535856586ad0f8cc6c8d189ea89bdb1",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/i18n.js",
+      "sha256": "e39c90b715a2f8bd32558247f219a4a8c1a1bea17a89ce09e121ed06293dd712",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.js",
+      "sha256": "2d6968c515a97fa393c5652b19a3ff66e7bc691d16d1247cda87b196b2633c5b",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.json",
+      "sha256": "0b79b5fef324da47d3005855815acabbaf2cc1bfedab08a38f5ab3b3a91af9ba",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    }
+  ],
+  "reviewedAt": "2026-10-10T05:00:00Z",
+  "review": "point-wing 1.0.2 exact bundled files; input movement speed reduced to 50%; Korean/English UI files and modified metadata inventoried on 2026-10-10."
+}

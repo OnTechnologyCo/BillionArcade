@@ -1,0 +1,29 @@
+{
+  "title": "루도",
+  "description": "주사위를 굴려 말 4개를 먼저 집으로! 컴퓨터 또는 친구와 즐기는 클래식 루도.",
+  "category": "보드",
+  "tags": [
+    "보드게임",
+    "주사위",
+    "멀티"
+  ],
+  "color": "#1e7fe0",
+  "added": "2026-09-16",
+  "order": 50,
+  "progress": {
+    "key": "ludo_wins",
+    "label": "{v}승"
+  },
+  "hidden": false,
+  "i18n": {
+    "en": {
+      "title": "Ludo",
+      "description": "Roll the dice and get all four tokens home first. Play classic Ludo against the computer or with friends.",
+      "tags": [
+        "Board",
+        "Dice",
+        "Multiplayer"
+      ]
+    }
+  }
+}

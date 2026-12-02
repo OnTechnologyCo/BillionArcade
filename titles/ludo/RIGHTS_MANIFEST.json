@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ludo",
+  "reviewedAt": "2026-10-10T05:00:00Z",
+  "review": "Repository file inventory, procedural graphics generators, network/asset references and bundled file hashes checked. External Google Fonts loading removed.; Korean/English UI files and modified metadata inventoried on 2026-10-10.",
+  "limitations": "Review does not establish the entire historical authorship chain, worldwide legal clearance, trademark or patent clearance, or clearance of other games.",
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "sha256": "186ae24546e7ac51802df85b29b680a94137b24a7989afa7fc54c29829ea2cde",
+      "source": "Current AI-assisted package review",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "041f5e27e8c551a81315cc2a6bc9b383f440095f372f9d60634f45e8e9783d68"
+    },
+    {
+      "path": "cover.svg",
+      "sha256": "7bb7b4bd1437980e9323c5a755773be1ebd416432501ca28fe4df1f9eeff3dd2",
+      "source": "Repository commit 965bd41; titles/ludo/cover.svg",
+      "method": "Procedural SVG; generation evidence: tests/ludo/make-cover.js; tests/ludo/engine.test.js",
+      "aiAssisted": false,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "game.json",
+      "sha256": "5e738a0a5ee0f4f3c4e7bd7559c05a86f6424c3eab33aa9e8a74d6dcda970330",
+      "source": "Repository commit 965bd41; titles/ludo/game.json",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "6cfa397adce5b02332334b1afed5f23de1666d178ff6cf21198411ec47ad780c"
+    },
+    {
+      "path": "index.html",
+      "sha256": "b12dfcc0a1e30e3321c5a3f55d3ea6d53e647ecf2a5d898f4c981dad0b14179b",
+      "source": "Repository commit 965bd41; titles/ludo/index.html",
+      "method": "Existing repository game code with inline procedural graphics and synthesized sound; external fonts removed in this change; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "cf2f480935c25c06197ec2ece6a4d10cc8d1d4c7ec865e29bde7a2c97390fe61"
+    },
+    {
+      "path": "ui/i18n.css",
+      "sha256": "2a1b758adf03b1a729c55ad8503d637ad535856586ad0f8cc6c8d189ea89bdb1",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/i18n.js",
+      "sha256": "e39c90b715a2f8bd32558247f219a4a8c1a1bea17a89ce09e121ed06293dd712",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.js",
+      "sha256": "2d6968c515a97fa393c5652b19a3ff66e7bc691d16d1247cda87b196b2633c5b",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.json",
+      "sha256": "0b79b5fef324da47d3005855815acabbaf2cc1bfedab08a38f5ab3b3a91af9ba",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    }
+  ]
+}

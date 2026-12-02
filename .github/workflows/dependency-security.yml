@@ -1,0 +1,62 @@
+name: Dependency security
+on:
+  pull_request:
+    paths: ['tunnel/**', 'installer/*tunnel.ps1', 'installer/build.ps1', 'deploy.ps1', 'tools/asset-optimize/**', 'tests/tunnel/**', '.github/workflows/dependency-security.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  assets:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: tools/asset-optimize
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: tools/asset-optimize/package-lock.json
+      - run: npm ci
+      - run: npm audit
+      - run: npm test
+      - run: node tests/mcp/integration.cjs
+        working-directory: .
+  tunnel:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      GOTOOLCHAIN: go1.27.3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.3'
+          cache-dependency-path: |
+            tunnel/go.sum
+            tunnel/sdk/go.sum
+      - run: go install golang.org/x/vuln/cmd/govulncheck@v1.9.0
+      - run: go test ./...
+        working-directory: tunnel
+      - run: govulncheck -scan=symbol ./...
+        working-directory: tunnel
+      - run: go test ./...
+        working-directory: tunnel/sdk
+      - run: govulncheck -scan=symbol ./...
+        working-directory: tunnel/sdk
+      - if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          ./installer/build-tunnel.ps1
+          ./tests/tunnel/build.ps1
+      - if: runner.os == 'Linux'
+        run: |
+          go build -trimpath -buildvcs=false -o ArcadeTunnel .
+          go version -m ArcadeTunnel
+        working-directory: tunnel

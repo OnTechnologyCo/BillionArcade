@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mini-factory",
+  "version": "1.0.0",
+  "reviewedAt": "2026-10-10T05:00:00Z",
+  "reviewScope": "신규 mini-factory 배포 파일의 제작 이력, 파일 목록, 외부 자료 반입 및 런타임 요청 여부",
+  "aiAssisted": true,
+  "externalAssetsIncluded": false,
+  "thirdPartyRuntimeDependencies": [],
+  "ownershipNote": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음.",
+  "limits": [
+    "기존 게임 전체의 권리 상태는 이번 검토에 포함하지 않음",
+    "전 세계 상표·특허·유사성 및 서비스 법률 요건의 검증은 포함하지 않음",
+    "법적 무침해 보증이 아님"
+  ],
+  "references": [
+    {
+      "url": "https://shapez.io/",
+      "purpose": "제작 전 장르 소개 확인",
+      "materialCopied": false
+    }
+  ],
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "sha256": "e82e83676e8e325e62496e3e3657648e13a9e7fea703100a4bbdd8863631ef70",
+      "bytes": 1704,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "이 게임의 제작 방식, 외부 자료 반입 여부와 검토 한계를 직접 서술; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "previousSha256": "1a088c33aa454ab7b2ea2876a9c50c8179263af94cf8508f22dd161883160cba",
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "cover.svg",
+      "sha256": "f69a1885916c4782bc116090a2a5c563a8df45623330bd5dd70cc56636f93925",
+      "bytes": 6377,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "코드로 기계·컨베이어·공장 바닥을 새로 그린 SVG",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "engine.mjs",
+      "sha256": "ec6e98b529969d9306ded71955c438a938bd925cb6c4734b1bb8423ee77bcd61",
+      "bytes": 10287,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "고정 시간 간격 생산·이동·주문·해금·저장 검증 로직을 독립 작성",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "game.json",
+      "sha256": "b67d405c24f8af4dcc1ee2109d990e81e08c86cd784cdb6b2c901be21a3c90f1",
+      "bytes": 761,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "억만 아케이드 규격의 신규 게임 메타데이터 직접 작성; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "previousSha256": "56377d775c78bbee778073a9a60d61a6c73be63b1cc8be700a6589211138490e",
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "game.mjs",
+      "sha256": "8de7ec2efb8e97c6985d6abdd657d469dc4542929010fe6decb5a6e445b30106",
+      "bytes": 34079,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "조작·Canvas 도형·Web Audio 합성 효과음·저장 및 UI를 독립 작성",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "index.html",
+      "sha256": "03042ddce081e9ca293b90e1bb410b9e107fe65301a01068c229e5c0a053a881",
+      "bytes": 4240,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "게임의 한국어 화면 구조와 문구 직접 작성; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "previousSha256": "b1726a7168ae4ccbfb14a06692f3b8309c6e96a632d5875d800a3b131df744eb",
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "style.css",
+      "sha256": "da2f1eaca82d95925cc4be42f8fb5fc162afa46c2ec58197a661767f2ef1916d",
+      "bytes": 14431,
+      "provenance": "이 프로젝트 요청에 따른 AI 보조 독립 작성",
+      "method": "게임 UI 및 반응형 스타일을 독립 작성",
+      "aiAssisted": true,
+      "externalOriginalUsed": false,
+      "thirdPartyLicense": null,
+      "source": "Existing private project file and preserved original production record; project inventory; see CREDITS.txt and recorded method",
+      "license": "공개 라이선스를 임의 부여하지 않음. AI 보조 결과물의 배타적 소유권 또는 저작권 성립을 단정하지 않음."
+    },
+    {
+      "path": "ui/i18n.css",
+      "sha256": "2a1b758adf03b1a729c55ad8503d637ad535856586ad0f8cc6c8d189ea89bdb1",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/i18n.js",
+      "sha256": "e39c90b715a2f8bd32558247f219a4a8c1a1bea17a89ce09e121ed06293dd712",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.js",
+      "sha256": "2d6968c515a97fa393c5652b19a3ff66e7bc691d16d1247cda87b196b2633c5b",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.json",
+      "sha256": "0b79b5fef324da47d3005855815acabbaf2cc1bfedab08a38f5ab3b3a91af9ba",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    }
+  ],
+  "review": "신규 mini-factory 배포 파일의 제작 이력, 파일 목록, 외부 자료 반입 및 런타임 요청 여부; Korean/English UI files and modified metadata inventoried on 2026-10-10."
+}

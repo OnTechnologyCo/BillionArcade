@@ -1,0 +1,18 @@
+미니 팩토리 1.0.0 — 억만 아케이드
+제작일: 2026-09-27
+
+게임 코드, UI, 컨베이어/기계/제품 그래픽, SVG 썸네일은 이 프로젝트의 요청에 따라 AI 보조로 독립 작성했습니다.
+Canvas/SVG로 도형을 직접 그렸고, 효과음은 Web Audio의 oscillator로 합성합니다.
+외부 게임 소스, 이미지, 모델, 텍스처, 녹음 음원, 아이콘 팩 및 라이브러리는 반입하지 않았습니다.
+기기의 시스템 글꼴을 참조하며 글꼴 파일을 복사하거나 배포하지 않습니다.
+외부 CDN이나 Google Fonts를 포함한 외부 런타임 요청을 사용하지 않습니다.
+
+장르 검토 단계에서 shapez의 공식 소개를 확인했지만 해당 게임의 코드, 에셋, 맵, UI를 가져오지 않았습니다.
+이 작품의 출처 기록은 RIGHTS_MANIFEST.json에 포함됩니다.
+임의의 MIT/CC0 등 공개 라이선스를 부여하지 않으며 프로젝트 소유자의 권리를 포기하지 않습니다.
+
+검토 범위: 신규 mini-factory 배포 폴더의 코드·그래픽·효과음 제작 방법 및 외부 파일 반입 여부.
+미확인 범위: 기존 게임 전체, 전 세계 상표·특허·유사성 판단, 국가별 등급분류·서비스 요건.
+AI 보조 제작물의 독점 소유권, 저작권 성립 또는 법적 무침해를 보증하는 문서가 아닙니다.
+
+2026-10-10: Korean/English product UI added with AI assistance. Translation resources are local to this game; no external translation service is called. Existing rights and component notices remain in effect. Current file hashes are recorded in RIGHTS_MANIFEST.json. This update does not certify worldwide legal clearance.

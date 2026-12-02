@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "gameId": "block-puzzle",
+  "reviewedAt": "2026-10-10T05:00:00Z",
+  "review": "Repository file inventory, procedural graphics generators, network/asset references and bundled file hashes checked. External Google Fonts loading removed.; Korean/English UI files and modified metadata inventoried on 2026-10-10.",
+  "limitations": "Review does not establish the entire historical authorship chain, worldwide legal clearance, trademark or patent clearance, or clearance of other games.",
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "sha256": "f7262625bed0f4424aaed031c3893782ba82c988ddd87c01676bdb7d01504834",
+      "source": "Current AI-assisted package review",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "456cbe13eed35165f081cd3cad153aec45cad309fb192b0489b4211bc42a1555"
+    },
+    {
+      "path": "cover.svg",
+      "sha256": "45b4519e7a77e14791d7712bbc9f853ec558b4e0bf0780099bcf18addd4323cd",
+      "source": "Repository commit 965bd41; titles/block-puzzle/cover.svg",
+      "method": "Procedural SVG; generation evidence: tests/block-puzzle/cover-gen.js; tests/block-puzzle/test.js",
+      "aiAssisted": false,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "game.json",
+      "sha256": "bd2ffb3f4801b2ffecd2a5b809303c8f61dabedcdbd80475607237e31f1b6d87",
+      "source": "Repository commit 965bd41; titles/block-puzzle/game.json",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "3ff943c8d2d664ca67e168a2f13cec2d761af5dccef530a995750dc562061ca5"
+    },
+    {
+      "path": "index.html",
+      "sha256": "8ee04578561e6e43870ed281a1089ac1a25f327ad326a3ba1dd5ea0d6a0ff76e",
+      "source": "Repository commit 965bd41; titles/block-puzzle/index.html",
+      "method": "Existing repository game code with inline procedural graphics and synthesized sound; external fonts removed in this change; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "a9cba0664cf1e6af5fcf1f29e51e2f16b1d8cc207cf2c0503c863664df3868b5"
+    },
+    {
+      "path": "ui/i18n.css",
+      "sha256": "2a1b758adf03b1a729c55ad8503d637ad535856586ad0f8cc6c8d189ea89bdb1",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/i18n.js",
+      "sha256": "e39c90b715a2f8bd32558247f219a4a8c1a1bea17a89ce09e121ed06293dd712",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.js",
+      "sha256": "2d6968c515a97fa393c5652b19a3ff66e7bc691d16d1247cda87b196b2633c5b",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.json",
+      "sha256": "0b79b5fef324da47d3005855815acabbaf2cc1bfedab08a38f5ab3b3a91af9ba",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "gameId": "mahjong",
+  "reviewedAt": "2026-10-10T05:00:00Z",
+  "review": "Repository file inventory, procedural graphics generators, network/asset references and bundled file hashes checked. External Google Fonts loading removed.; Korean/English UI files and modified metadata inventoried on 2026-10-10.",
+  "limitations": "Review does not establish the entire historical authorship chain, worldwide legal clearance, trademark or patent clearance, or clearance of other games.",
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "sha256": "049297964715cab907e7fd9b63b137972fac1c0786602166fd23a05f8100327b",
+      "source": "Current AI-assisted package review",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "61d7626198f83557acea3e17978b0562db98e79888fa9a8fd6ae58ca6e420f44"
+    },
+    {
+      "path": "cover.svg",
+      "sha256": "72723e11117543e5e90cf738d2ab9ace4feb65cb976a183ae558bb001b9fed44",
+      "source": "Repository commit 965bd41; titles/mahjong/cover.svg",
+      "method": "Procedural SVG; generation evidence: tests/mahjong/cover.js; tests/mahjong/model200.js",
+      "aiAssisted": false,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "game.json",
+      "sha256": "e832e649f230d80a8ae580f24d9cbea67c1147181851fd7e69fac61ff5448edc",
+      "source": "Repository commit 965bd41; titles/mahjong/game.json",
+      "method": "Project metadata / review documentation; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "7c9c91bd60f0bd1b8638cc487cf23a20aa932a2034abe72614e58802ab4404ea"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c2bc6646ecd2c76c762abf565e5f1d8ad2f1d8b927a8445752dac06bf31c74b8",
+      "source": "Repository commit 965bd41; titles/mahjong/index.html",
+      "method": "Existing repository game code with inline procedural graphics and synthesized sound; external fonts removed in this change; 2026-10-10 product UI/metadata translation update",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained",
+      "previousSha256": "6cb5f3ce637c0bb9e6d4b4efeef7001ecf1f6f84cf8c5730a08cd98119116d56"
+    },
+    {
+      "path": "ui/i18n.css",
+      "sha256": "2a1b758adf03b1a729c55ad8503d637ad535856586ad0f8cc6c8d189ea89bdb1",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/i18n.js",
+      "sha256": "e39c90b715a2f8bd32558247f219a4a8c1a1bea17a89ce09e121ed06293dd712",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.js",
+      "sha256": "2d6968c515a97fa393c5652b19a3ff66e7bc691d16d1247cda87b196b2633c5b",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    },
+    {
+      "path": "ui/strings.json",
+      "sha256": "0b79b5fef324da47d3005855815acabbaf2cc1bfedab08a38f5ab3b3a91af9ba",
+      "source": "Project-authored Korean/English UI module and translation dictionary, 2026-10-10",
+      "method": "AI-assisted original UI code or product-text translation; no external assets or translation API",
+      "aiAssisted": true,
+      "thirdPartyAssetsObserved": false,
+      "license": "No additional open-source license granted; existing owner rights retained"
+    }
+  ]
+}

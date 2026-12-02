@@ -1,0 +1,29 @@
+{
+  "title": "마작 솔리테어",
+  "description": "크고 또렷한 마작패로 즐기는 짝 맞추기 퍼즐. 위와 양옆이 열린 같은 패 두 장을 골라 판을 비워요.",
+  "category": "보드",
+  "tags": [
+    "퍼즐",
+    "보드",
+    "힐링"
+  ],
+  "color": "#1d6b5c",
+  "added": "2026-09-16",
+  "order": 60,
+  "progress": {
+    "key": "mj_level",
+    "label": "레벨 {v} 진행 중"
+  },
+  "hidden": false,
+  "i18n": {
+    "en": {
+      "title": "Mahjong Solitaire",
+      "description": "Match large, clear tiles. Remove identical pairs with a free top and side to clear the board.",
+      "tags": [
+        "Puzzle",
+        "Board",
+        "Relaxing"
+      ]
+    }
+  }
+}

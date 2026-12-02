@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko">
+<head><link rel="stylesheet" href="/ui/i18n.css"><script src="/ui/strings.js"></script><script src="/ui/i18n.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b2650">
+<title>억만 아케이드</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='9' width='26' height='16' rx='8' fill='%238a2ee6'/%3E%3Cpath d='M9 14v6M6 17h6' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='15' r='2' fill='%23f7c52b'/%3E%3Ccircle cx='24' cy='19' r='2' fill='%23f26cc3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg1:#463f7e;--bg2:#221e40;--card:#3a3470;--card-hi:#443d80;--line:rgba(215,220,255,.14);
+  --ink:#fff;--muted:#aaa4dc;--faint:#7f79b8;--yellow:#ffd23f;--pink:#ff7fd9;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg2)}
+body{margin:0;min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,var(--bg1),var(--bg2) 70%) fixed;color:var(--ink);font-family:system-ui,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 28px) 16px calc(env(safe-area-inset-bottom) + 40px)}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
+.brand>div:last-child{min-width:0}#siteBrand,#siteTagline{overflow-wrap:anywhere}
+.brand-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#8a2ee6,#f26cc3);display:grid;place-items:center;box-shadow:0 4px 0 #2a1152,0 8px 24px rgba(138,46,230,.35);flex:none}
+.brand-mark svg{width:28px;height:28px}
+h1{margin:0;font-size:28px;font-weight:700;letter-spacing:-.3px;line-height:1.1}
+h1 b{color:var(--yellow)}
+.tagline{margin:3px 0 0;color:var(--muted);font-size:14px}
+.count{color:var(--faint);font-size:14px;white-space:nowrap;padding-bottom:4px}
+
+/* 카테고리 칩 */
+.cats{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 22px;padding:10px 16px;background:rgba(34,30,64,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.cats::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#d6d2ff;font-size:14px;font-weight:600;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{background:rgba(255,255,255,.12)}
+.chip svg{width:17px;height:17px;flex:none}
+.chip .n{font-size:12px;font-weight:500;opacity:.65}
+.chip[aria-pressed="true"]{background:#fff;border-color:#fff;color:#2b2650}
+.chip[aria-pressed="true"] svg{color:var(--cc)}
+.chip:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+
+/* 섹션 */
+.section{margin-bottom:36px}
+.sec-head{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.sec-icon{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--cc);box-shadow:0 3px 0 rgba(0,0,0,.25);flex:none}
+.sec-icon svg{width:19px;height:19px;color:#fff}
+.sec-head h2{margin:0;font-size:21px;font-weight:700}
+.sec-head .n{color:var(--faint);font-size:14px}
+.sec-head .more{margin-left:auto;border:0;background:none;color:var(--yellow);font-size:14px;font-weight:600;cursor:pointer;padding:6px 2px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:transform .18s ease,box-shadow .18s ease,background .18s}
+.card:hover{transform:translateY(-4px);background:var(--card-hi);box-shadow:0 10px 0 rgba(0,0,0,.18),0 14px 34px color-mix(in srgb,var(--accent) 35%,transparent)}
+.card:active{transform:translateY(1px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.card:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.cover{position:relative;aspect-ratio:5/3;background:linear-gradient(135deg,var(--accent),#2e2957);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.card:hover .cover img{transform:scale(1.04)}
+.cover .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;font-weight:700;color:rgba(255,255,255,.85)}
+.badge{position:absolute;top:10px;left:10px;padding:3px 9px;border-radius:999px;background:#ff5c8a;font-size:12px;font-weight:700;letter-spacing:.5px;box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.title{margin:0;font-size:20px;font-weight:700}
+.play{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(#8bdc4a,#5fb42a);box-shadow:0 3px 0 #3f7d18}
+.play svg{width:16px;height:16px;margin-left:2px}
+.desc{margin:0;color:var(--muted);font-size:14px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:auto;padding-top:4px}
+.tag{padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.08);color:#d6d2ff;font-size:12px}
+.progress{margin-left:auto;font-size:12px;color:var(--yellow);font-weight:600}
+.soon{border:2px dashed var(--line);border-radius:20px;min-height:200px;display:grid;place-items:center;text-align:center;color:var(--faint);padding:24px;font-size:14px;line-height:1.6}
+.soon strong{display:block;color:var(--muted);font-size:16px;margin-bottom:2px}
+.state{text-align:center;color:var(--muted);padding:48px 16px;font-size:15px}
+.state button{border:0;background:none;color:var(--yellow);cursor:pointer;text-decoration:underline;padding:0}
+.skeleton{border-radius:20px;background:linear-gradient(90deg,var(--card) 30%,var(--card-hi) 50%,var(--card) 70%);background-size:200% 100%;animation:sk 1.2s infinite;min-height:280px}
+@keyframes sk{to{background-position:-200% 0}}
+footer{margin-top:12px;text-align:center;color:var(--faint);font-size:12px}
+@media (max-width:480px){h1{font-size:24px}.count{display:none}.grid{gap:14px}.sec-head h2{font-size:19px}}
+@media (min-width:720px){.cats{position:static;margin:0 0 26px;padding:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;flex-wrap:wrap;overflow:visible}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="5.5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="15.5" cy="11.5" r=".6" fill="#fff"/><circle cx="18" cy="14" r=".6" fill="#fff"/></svg></div>
+      <div>
+        <h1 id="siteBrand">억만 <b>아케이드</b></h1>
+        <p class="tagline" id="siteTagline">골라서 바로 플레이</p>
+      </div>
+    </div>
+    <div class="count" id="count"></div>
+  </header>
+
+  <nav class="cats" id="cats" aria-label="카테고리"></nav>
+
+  <main id="list" aria-live="polite">
+    <div class="grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+  </main>
+
+  <footer><a href="/account" style="color:inherit">회원·상점</a> · <span id="host"></span> · <a href="/admin" style="color:inherit">관리자 · MCP 연결</a> · <a href="/manual" style="color:inherit">도움말</a></footer>
+</div>
+
+<script>
+const NEW_DAYS = 14;
+document.getElementById('host').textContent = location.hostname;
+const ALL = '전체';
+const svg = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICONS = {
+  all: svg('<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>'),
+  action: svg('<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'),
+  arcade: svg('<rect x="2" y="7" width="20" height="11" rx="5.5"/><path d="M7 10.5v4M5 12.5h4"/><path d="M15.5 11.5h.01M18 14h.01"/>'),
+  puzzle: svg('<path d="M9 3h3a2 2 0 1 1 4 0h3v5a2 2 0 1 1 0 4v7h-6a2 2 0 1 0-4 0H3v-6a2 2 0 1 0 0-4V3z"/>'),
+  casual: svg('<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/>'),
+  board: svg('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/>'),
+  card: svg('<rect x="3" y="6" width="11" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>'),
+  sports: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'),
+  racing: svg('<path d="M5 21V4M5 4h13l-2 4 2 4H5"/>'),
+  strategy: svg('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'),
+  idle: svg('<path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9"/>'),
+  multi: svg('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.6 3 2.4 3.5 5.2"/>'),
+  word: svg('<path d="M4 20 9.5 4h1L16 20M6.5 14h7"/><path d="M18 11v9"/>'),
+};
+// 표시 순서 = 이 배열 순서. 여기에 없는 카테고리는 뒤에 붙는다.
+const CATEGORIES = [
+  { id: '액션', icon: 'action', color: '#ff5c5c' },
+  { id: '아케이드', icon: 'arcade', color: '#ff9f1c' },
+  { id: '퍼즐', icon: 'puzzle', color: '#8a2ee6' },
+  { id: '캐주얼', icon: 'casual', color: '#f2559f' },
+  { id: '보드', icon: 'board', color: '#1ca36b' },
+  { id: '카드', icon: 'card', color: '#2f7de1' },
+  { id: '스포츠', icon: 'sports', color: '#16a5b8' },
+  { id: '레이싱', icon: 'racing', color: '#e8413c' },
+  { id: '전략', icon: 'strategy', color: '#5a6bd8' },
+  { id: '방치형', icon: 'idle', color: '#c4892b' },
+  { id: '단어', icon: 'word', color: '#3aa76d' },
+  { id: '멀티플레이', icon: 'multi', color: '#e0457b' },
+];
+const OTHER = '기타';
+
+const $list = document.getElementById('list');
+const $cats = document.getElementById('cats');
+let games = [], current = ALL;
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function catInfo(id) {
+  return CATEGORIES.find(c => c.id === id) || { id, icon: 'all', color: '#6e63c9' };
+}
+function groupByCategory(list) {
+  const map = new Map();
+  for (const g of list) {
+    const c = g.category || OTHER;
+    if (!map.has(c)) map.set(c, []);
+    map.get(c).push(g);
+  }
+  const rank = id => { const i = CATEGORIES.findIndex(c => c.id === id); return i < 0 ? (id === OTHER ? 1e4 : 999) : i; };
+  return [...map.entries()].sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0], 'ko'));
+}
+function readProgress(p) {
+  if (!p || !p.key) return null;
+  try {
+    const raw = localStorage.getItem(p.key);
+    if (raw === null) return null;
+    let v = raw; try { v = JSON.parse(raw); } catch (e) {}
+    return (p.label || '{v}').replace('{v}', v);
+  } catch (e) { return null; }
+}
+function isNew(added) {
+  if (!added) return false;
+  const t = Date.parse(added);
+  return !isNaN(t) && Date.now() - t < NEW_DAYS * 864e5;
+}
+
+function card(g) {
+  const a = el('a', 'card');
+  a.href = I18n.url(g.url);
+  const localized = g.i18n?.[I18n.language()] || g;
+  const gameTitle = typeof localized.title === 'string' ? localized.title : g.title;
+  const gameDescription = typeof localized.description === 'string' ? localized.description : g.description;
+  const gameTags = Array.isArray(localized.tags) ? localized.tags : g.tags;
+  a.style.setProperty('--accent', /^#[0-9a-f]{3,8}$/i.test(g.color) ? g.color : '#6e63c9');
+  a.setAttribute('aria-label', `${gameTitle} ${I18n.text('플레이')}`);
+
+  const cover = el('div', 'cover');
+  const placeholder = () => cover.prepend(el('div', 'ph', gameTitle.slice(0, 1)));
+  if (g.cover) {
+    const img = el('img'); img.src = g.cover; img.alt = ''; img.loading = 'lazy';
+    img.onerror = () => { img.remove(); placeholder(); };
+    cover.appendChild(img);
+  } else placeholder();
+  if (isNew(g.added)) cover.appendChild(el('span', 'badge', 'NEW'));
+  a.appendChild(cover);
+
+  const info = el('div', 'info');
+  const row = el('div', 'title-row');
+  const title = el('h3', 'title', gameTitle); title.dataset.i18nSkip = ''; row.appendChild(title);
+  const play = el('span', 'play');
+  play.innerHTML = '<svg viewBox="0 0 24 24" fill="#fff"><path d="M6 4l14 8-14 8z"/></svg>';
+  row.appendChild(play);
+  info.appendChild(row);
+  if (gameDescription) { const description = el('p', 'desc', gameDescription); description.dataset.i18nSkip = ''; info.appendChild(description); }
+
+  const meta = el('div', 'meta');
+  gameTags.forEach(t => { const tag = el('span', 'tag', t); tag.dataset.i18nSkip = ''; meta.appendChild(tag); });
+  const prog = readProgress(g.progress);
+  if (prog) meta.appendChild(el('span', 'progress', prog));
+  info.appendChild(meta);
+  a.appendChild(info);
+  return a;
+}
+
+function section(catId, list, withMore) {
+  const info = catInfo(catId);
+  const sec = el('section', 'section');
+  sec.style.setProperty('--cc', info.color);
+  const head = el('div', 'sec-head');
+  const icon = el('span', 'sec-icon'); icon.innerHTML = ICONS[info.icon] || ICONS.all;
+  head.append(icon, el('h2', null, catId), el('span', 'n', `${list.length}개`));
+  if (withMore) {
+    const more = el('button', 'more', '이것만 보기 ›');
+    more.onclick = () => select(catId, true);
+    head.appendChild(more);
+  }
+  const grid = el('div', 'grid');
+  list.forEach(g => grid.appendChild(card(g)));
+  sec.append(head, grid);
+  return sec;
+}
+
+function chip(id, count, iconKey, color) {
+  const b = el('button', 'chip');
+  b.type = 'button';
+  b.style.setProperty('--cc', color);
+  b.setAttribute('aria-pressed', String(id === current));
+  b.innerHTML = ICONS[iconKey] || ICONS.all;
+  b.append(el('span', null, id), el('span', 'n', String(count)));
+  b.onclick = () => select(id, false);
+  return b;
+}
+
+function render() {
+  const groups = groupByCategory(games);
+  if (current !== ALL && !groups.some(([c]) => c === current)) current = ALL;
+
+  $cats.innerHTML = '';
+  $cats.hidden = groups.length < 2;
+  $cats.appendChild(chip(ALL, games.length, 'all', '#6e63c9'));
+  for (const [c, list] of groups) { const i = catInfo(c); $cats.appendChild(chip(c, list.length, i.icon, i.color)); }
+
+  $list.innerHTML = '';
+  if (current === ALL) {
+    for (const [c, list] of groups) $list.appendChild(section(c, list, groups.length > 1));
+  } else {
+    $list.appendChild(section(current, groups.find(([c]) => c === current)[1], false));
+  }
+  if (games.length < 4) {
+    const grid = $list.querySelector('.section:last-child .grid');
+    const soon = el('div', 'soon'), box = el('div');
+    box.appendChild(el('strong', null, '다음 게임 준비 중'));
+    box.appendChild(document.createTextNode('새 게임이 추가되면 여기에 나타나요'));
+    soon.appendChild(box);
+    grid && grid.appendChild(soon);
+  }
+}
+
+function select(id, scrollUp) {
+  current = id;
+  // 게임에 들어갔다 뒤로 오면 같은 카테고리가 보이도록 주소에 남긴다
+  history.replaceState(null, '', id === ALL ? location.pathname : '#' + encodeURIComponent(id));
+  render();
+  const active = $cats.querySelector('[aria-pressed="true"]');
+  if (active) active.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+  if (scrollUp) window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+async function load() {
+  loadBrand();
+  try {
+    const res = await fetch('/api/games', { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    games = await res.json();
+    document.getElementById('count').textContent = `게임 ${games.length}개`;
+    if (!games.length) {
+      $cats.hidden = true;
+      $list.innerHTML = '';
+      $list.appendChild(el('div', 'state', '아직 등록된 게임이 없어요.'));
+      return;
+    }
+    try { current = decodeURIComponent(location.hash.slice(1)) || ALL; } catch (e) { current = ALL; }
+    render();
+  } catch (e) {
+    $cats.hidden = true;
+    $list.innerHTML = '';
+    const s = el('div', 'state', '게임 목록을 불러오지 못했어요. ');
+    const retry = el('button', null, '다시 시도');
+    retry.onclick = load;
+    s.appendChild(retry);
+    $list.appendChild(s);
+  }
+}
+async function loadBrand() {
+  try {
+    const response = await fetch('/api/platform', { cache: 'no-store' });
+    if (!response.ok) return;
+    const site = await response.json();
+    if (site.enabled) { document.getElementById('siteBrand').dataset.i18nSkip = ''; document.getElementById('siteTagline').dataset.i18nSkip = ''; document.getElementById('siteBrand').textContent = site.siteName; document.getElementById('siteTagline').textContent = site.introduction; document.title = site.siteName; }
+    else { delete document.getElementById('siteBrand').dataset.i18nSkip; delete document.getElementById('siteTagline').dataset.i18nSkip; document.getElementById('siteBrand').replaceChildren('억만 ', el('b', null, '아케이드')); document.getElementById('siteTagline').textContent = '골라서 바로 플레이'; document.title = '억만 아케이드'; }
+  } catch { /* A member service error must not prevent games from loading. */ }
+}
+window.addEventListener('arcade-language-change', () => { render(); });
+load();
+// 게임에서 뒤로가기로 돌아왔을 때 진행 상황 갱신
+addEventListener('pageshow', e => { if (e.persisted) load(); });
+</script>
+</body>
+</html>

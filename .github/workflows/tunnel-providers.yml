@@ -1,0 +1,21 @@
+name: Tunnel providers
+on:
+  pull_request:
+    paths: ['lib/tunnel-*.js', 'lib/mcp*.js', 'lib/admin-common.js', 'lib/studio.js', 'server.js', 'admin/**', 'tests/tunnel/**', 'tests/mcp/**', '.github/workflows/tunnel-providers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  providers:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test tests/tunnel/providers.cjs
+      - run: node tests/mcp/integration.cjs
+      - run: node --test tests/mcp/gemini-oauth.cjs tests/mcp/gemini-settings.cjs tests/mcp/gemini-settings-tools.cjs

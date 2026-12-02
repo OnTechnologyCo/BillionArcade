@@ -1,0 +1,27 @@
+{
+  "title": "블록 퍼즐",
+  "description": "블록을 끌어다 놓아 가로·세로 줄을 채워 터뜨리는 퍼즐. 연달아 지우면 콤보 점수가 쌓여요.",
+  "category": "퍼즐",
+  "tags": [
+    "퍼즐",
+    "캐주얼"
+  ],
+  "color": "#3456b8",
+  "added": "2026-09-16",
+  "order": 20,
+  "progress": {
+    "key": "bp_best",
+    "label": "최고 {v}점"
+  },
+  "hidden": false,
+  "i18n": {
+    "en": {
+      "title": "Block Puzzle",
+      "description": "Drag blocks to fill rows and columns. Clear lines in succession to build combo scores.",
+      "tags": [
+        "Puzzle",
+        "Casual"
+      ]
+    }
+  }
+}

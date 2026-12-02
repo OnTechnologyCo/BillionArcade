@@ -1,0 +1,31 @@
+{
+  "id": "point-wing",
+  "title": "포인트 윙 · 스톰 에이스",
+  "version": "1.0.2",
+  "description": "누른 곳이 조이스틱! 자동 사격·유도미사일·노바 폭발로 돌파하는 2D 슈팅.",
+  "category": "액션",
+  "tags": [
+    "비행슈팅",
+    "원터치",
+    "보스전"
+  ],
+  "color": "#ffb565",
+  "added": "2026-10-02",
+  "order": 10,
+  "progress": {
+    "key": "pw_best",
+    "label": "최고 {v}점"
+  },
+  "hidden": false,
+  "i18n": {
+    "en": {
+      "title": "Point Wing · Storm Ace",
+      "description": "Touch to center your joystick. Break through with auto fire, guided missiles and Nova blasts.",
+      "tags": [
+        "Flight shooter",
+        "One touch",
+        "Boss battles"
+      ]
+    }
+  }
+}
