@@ -113,6 +113,9 @@ test('Gemini OIDC discovery, omitted/trailing-slash resource, padded PKCE, and e
  assert.equal(start.status,302);
  const loc=start.headers.get('location');
  const page=await f.request(loc);assert.equal(page.status,200);
+ const csp=page.headers.get('content-security-policy');
+ assert.ok(csp.includes('https://gemini.google.com')&&csp.includes('https://accounts.google.com'),'Google OAuth consent CSP must allow multi-hop Gemini redirects');
+ assert.ok(!page.value.includes('minlength='),'Consent password input must not silently block submit on mobile');
  const csrf=page.value.match(/name="csrf" value="([a-f0-9]+)"/)[1];
  const res=await f.request(f.accountOrigin+'/mcp-authorize',{
   form:{request:new URL(loc).searchParams.get('request'),csrf,password:'fixture-password',decision:'approve'},
