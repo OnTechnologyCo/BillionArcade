@@ -25,8 +25,8 @@ const tool=async(name,args={})=>{const r=await rpc('tools/call',{name,arguments:
  const discovery=await req(origin+'/.well-known/oauth-protected-resource/mcp');ok(discovery.value.resource===origin+'/mcp','protected resource discovery');
  const meta=await req(origin+'/.well-known/oauth-authorization-server');ok(meta.value.code_challenge_methods_supported[0]==='S256','PKCE discovery');
  const anonymous=async(method,params={},headers={})=>req(origin+'/mcp',json({jsonrpc:'2.0',id:9,method,params},{Accept:'application/json, text/event-stream',...headers}));
- ok((await anonymous('initialize',{protocolVersion:'2025-11-25'})).value.result.serverInfo.version==='2.3.0','plugin bootstrap works before login');
- const catalog=await anonymous('tools/list');ok(catalog.code===200&&['arcade_upload_asset','arcade_record_rights','arcade_inspect_game','arcade_publish_project'].every(n=>catalog.value.result.tools.some(t=>t.name===n)),'tool discovery works before login');
+ ok((await anonymous('initialize',{protocolVersion:'2025-11-25'})).value.result.serverInfo.version==='2.4.0','plugin bootstrap works before login');
+ const catalog=await anonymous('tools/list');ok(catalog.code===200&&['arcade_upload_asset','arcade_record_rights','arcade_inspect_game','arcade_publish_project','arcade_site_read','arcade_site_write'].every(n=>catalog.value.result.tools.some(t=>t.name===n)),'tool discovery works before login');
  ok(catalog.value.result.tools.every(t=>t.securitySchemes?.[0]?.type==='oauth2'&&t.securitySchemes[0].scopes[0]==='arcade:manage'&&JSON.stringify(t._meta.securitySchemes)===JSON.stringify(t.securitySchemes)),'all tool descriptors advertise OAuth and compatibility metadata');
  ok((await req(origin+'/mcp',json({jsonrpc:'2.0',method:'notifications/initialized'}))).code===202,'pre-login initialization notification accepted');
  for(const t of catalog.value.result.tools){

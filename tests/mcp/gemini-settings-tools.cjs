@@ -12,7 +12,7 @@ const error=(result,code)=>{assert.equal(result.isError,true);assert.equal(resul
 
 test('authenticated discovery routes both tools and reports target, defaults, effective values and write protection',async t=>{
  const {f,access,target}=await setup(t),list=(await f.rpc(access,'tools/list',{})).value.result.tools;
- assert.equal(list.length,16);for(const name of [GET,SET])assert.ok(list.find(tool=>tool.name===name));
+ assert.equal(list.length,18);for(const name of [GET,SET,'arcade_site_read','arcade_site_write'])assert.ok(list.find(tool=>tool.name===name));
  const view=data(await call(f,access,GET,{expected_target_id:target}));assert.equal(view.target_id,target);assert.equal(view.scope,'google_connections_for_this_server');assert.equal(view.gemini_permission_updated,false);
  const setter=view.tools.find(tool=>tool.name===SET);assert.equal(setter.editable,false);assert.equal(setter.annotations.readOnlyHint,false);assert.equal(view.tools.find(tool=>tool.name===GET).annotations.readOnlyHint,true);
  assert.deepEqual(view,f.mcp.geminiSettings());assert.equal(view.deployment.version,'development');

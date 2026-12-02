@@ -11,6 +11,7 @@ const { publicSite } = require('./lib/site-workspace');
 const { createPlatform } = require('./lib/platform');
 const { createMcp } = require('./lib/mcp');
 const { createHttpsManager } = require('./lib/https-manager');
+const { createAnalytics } = require('./lib/analytics');
 
 // 설정: config.json { "port": 18188, "publicUrl": "http://example.com:18188" } — 환경변수 PORT가 우선
 function readConfig() {
@@ -128,7 +129,9 @@ platform.server.listen(ACCOUNT_PORT, '0.0.0.0', () => console.log(`회원·상�
 const studio = createStudio({ root: __dirname, port: ADMIN_PORT, portalPort: PORT, portalPublicUrl: CONFIG.publicUrl || '', listGames, platform, tunnel, httpsManager });
 studio.server.on('error', e => { console.error('관리자 서버 시작 실패:', e.message); process.exit(13); });
 studio.server.listen(ADMIN_PORT, studio.listenHost(), () => console.log(`관리자: http://127.0.0.1:${ADMIN_PORT} · 수신 IP ${studio.listenHost()}`));
-const sharedAuth={},mcpOptions={root:__dirname,portalPort:PORT,accountPort:ACCOUNT_PORT,studio,shared:sharedAuth,tunnel:{publicReachable:()=>tunnel.publicReachable(),trustedClientAddress:(req,id)=>httpsManager.trustedClientAddress(req,id)||tunnel.trustedClientAddress(req,id)}};
+const trustedClient = (req, id) => httpsManager.trustedClientAddress(req, id) || tunnel.trustedClientAddress(req, id);
+const analytics = createAnalytics({ root: __dirname, trustedClientAddress: trustedClient });
+const sharedAuth={},mcpOptions={root:__dirname,portalPort:PORT,accountPort:ACCOUNT_PORT,studio,analytics,shared:sharedAuth,tunnel:{publicReachable:()=>tunnel.publicReachable(),trustedClientAddress:trustedClient}};
 const mcp = createMcp({...mcpOptions,portalUrl:()=>tunnel.enabled()?tunnel.url('games'):CONFIG.publicUrl||'',accountUrl:()=>platform.remoteUrl()});
 const directMcps=new Map();
 function mcpFor(req,service){
@@ -152,6 +155,7 @@ const portal = http.createServer({ maxHeaderSize: 32 * 1024 }, (req, res) => {
   if (['/ui/i18n.js', '/ui/strings.js', '/ui/i18n.css'].includes(p)) return serveFile(req, res, path.join(__dirname, 'ui'), p.slice(4));
   if (p === '/healthz') return send(res, 200, 'ok');
   if (p === '/api/games') return send(res, 200, JSON.stringify(listGames()), 'application/json; charset=utf-8', { 'Cache-Control': 'no-store' });
+  if (p === '/api/stats') return send(res, 200, JSON.stringify(analytics.snapshot()), 'application/json; charset=utf-8', { 'Cache-Control': 'no-store' });
   if (p === '/api/platform') return send(res, 200, JSON.stringify(publicSite(platform.configuration())), 'application/json; charset=utf-8', { 'Cache-Control': 'no-store' });
   if (p === '/account' || p === '/account/') {
     const host = req.headers.host || '', local = !req.headers['x-forwarded-for'] && !req.headers['x-forwarded-proto'] && ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress) && /^(localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/.test(host);
@@ -165,8 +169,20 @@ const portal = http.createServer({ maxHeaderSize: 32 * 1024 }, (req, res) => {
     return target ? send(res, 302, '', 'text/plain', { Location: target }) : send(res, 403, '외부 관리자 주소가 설정되지 않았습니다. 서버 PC의 트레이 → 관리자 설정에서 설정하세요.');
   }
   if (p === '/' || p === '/index.html') {
+    analytics.record({ kind: 'home', id: 'home', req });
     const custom = path.join(__dirname, 'data', 'hub');
     return serveFile(req, res, fs.existsSync(path.join(custom, 'index.html')) ? custom : HUB, 'index.html');
+  }
+  if (p.startsWith('/pages/')) {
+    const [, , slug, ...rest] = p.split('/');
+    if (!ID_RE.test(slug || '')) return send(res, 404, 'Not found');
+    const pageRoot = path.join(__dirname, 'data', 'site', 'pages', slug);
+    if (!fs.existsSync(pageRoot)) return send(res, 404, 'Not found');
+    if (!rest.length) return send(res, 301, '', 'text/plain', { Location: `/pages/${slug}/` });
+    const rel = rest.join('/') || 'index.html';
+    const target = rel.endsWith('/') ? rel + 'index.html' : rel;
+    if (target === 'index.html') analytics.record({ kind: 'page', id: slug, req });
+    return serveFile(req, res, pageRoot, target);
   }
   if (p === '/manual') return serveFile(req, res, __dirname, 'MANUAL.html');
   if (p.startsWith('/manual/')) return serveFile(req, res, path.join(__dirname, 'manual'), p.slice(8));
@@ -178,10 +194,12 @@ const portal = http.createServer({ maxHeaderSize: 32 * 1024 }, (req, res) => {
   // /magic-sort → /magic-sort/ (게임 내부 상대경로가 깨지지 않도록)
   if (!rest.length) return send(res, 301, '', 'text/plain', { Location: `/${id}/` });
   const rel = rest.join('/') || 'index.html';
-  serveFile(req, res, root, rel.endsWith('/') ? rel + 'index.html' : rel);
+  const target = rel.endsWith('/') ? rel + 'index.html' : rel;
+  if (target === 'index.html') analytics.record({ kind: 'game', id, req });
+  serveFile(req, res, root, target);
 }).listen(PORT, '0.0.0.0', () => console.log(`[${new Date().toISOString()}] game portal listening on :${PORT}`));
 // 세 로컬 수신기가 모두 준비된 뒤에만 터널을 시작한다. 인증 오류가 게임 서버를 중지시키지 않는다.
 Promise.all([portal, platform.server, studio.server].map(s => s.listening ? Promise.resolve() : new Promise(resolve => s.once('listening', resolve))))
   .then(() => Promise.allSettled([tunnel.start(),httpsManager.start()])).catch(() => console.error('외부 연결 시작 실패. 관리자 연결 설정을 확인하세요.'));
-function shutdown() { tunnel.close().catch(() => {}); httpsManager.close().catch(()=>{}); studio.close(); platform.close(); portal.close(); setTimeout(() => process.exit(0), 6000).unref(); }
+function shutdown() { analytics.flush(); tunnel.close().catch(() => {}); httpsManager.close().catch(()=>{}); studio.close(); platform.close(); portal.close(); setTimeout(() => process.exit(0), 6000).unref(); }
 process.on('SIGINT', shutdown); process.on('SIGTERM', shutdown);
