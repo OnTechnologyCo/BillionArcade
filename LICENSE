@@ -1,32 +1,21 @@
-BillionArcade — Source Availability Notice
+MIT License
 
-Copyright (c) 2026 the respective project rights holders, where copyright applies.
-All rights reserved, except rights expressly granted below, by applicable law,
-by GitHub's Terms of Service, or by a separately identified third-party license.
+Copyright (c) 2026 OnTechnologyCo
 
-The project-authored source is published for inspection. Publication does not
-grant a general license to use, modify, distribute, sublicense, sell or operate
-the project. Obtain permission from the relevant rights holder for such uses,
-unless a statutory exception or an existing separate agreement applies.
-Device-bound license activation has been removed in this public release. This notice does not change rights already granted by an agreement.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-GitHub users retain the platform rights to view and fork a public repository
-under GitHub's Terms of Service. Nothing here restricts those rights or legal
-exceptions. Names, logos and trademarks are not separately licensed by this
-notice. No patent license is granted.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Separately identified third-party material remains under its own license.
-In particular, the bundled three.js files are MIT licensed, as stated in
-titles/mini-kart/lib/three.LICENSE.txt. This notice does not override that license.
-See THIRD_PARTY_NOTICES.md and each game's CREDITS.txt / RIGHTS_MANIFEST.json.
-
-The published material is provided as is. No assurance of worldwide rights
-clearance, fitness, support or uninterrupted operation is given. Nothing here
-limits rights or liabilities that cannot lawfully be limited.
-
-한글 안내
-이 공개 저장소에서는 장치 라이선스 인증이 제거되었으며, 프로젝트 작성 소스는
-열람 및 개인 실행 목적으로 공개합니다. 공개만으로 일반적인 이용·수정·배포·판매·운영 허가를 부여하지
-않습니다. 별도 계약·법정 예외·GitHub 약관상 열람 및 포크 권리는 유지됩니다.
-명시된 외부 구성 요소에는 해당 구성 요소의 라이선스가 적용됩니다.
-이 문서는 AI 생성 부분의 저작권 성립이나 전 세계 무침해를 보증하지 않습니다.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

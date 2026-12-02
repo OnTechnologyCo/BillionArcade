@@ -86,4 +86,4 @@ Outputs `dist\BillionArcade-Setup-<version>.exe` and `dist\BillionArcade-Setup.e
 
 - **Korean README:** [README.ko.md](README.ko.md)
 - **Game & Portal Guides:** [GAME_DEV_GUIDE.md](GAME_DEV_GUIDE.md) · [PORTAL_DEV_GUIDE.md](PORTAL_DEV_GUIDE.md) · [docs/MCP_GUIDE.md](docs/MCP_GUIDE.md) · [docs/TUNNEL_PROVIDERS.md](docs/TUNNEL_PROVIDERS.md)
-- **Policies & Notices:** [LICENSE](LICENSE) · [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · [SECURITY.md](SECURITY.md) · [PRIVACY.md](PRIVACY.md)
+- **License & Notices:** **MIT License** (commercial use allowed — see [LICENSE](LICENSE)) · [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · [SECURITY.md](SECURITY.md) · [PRIVACY.md](PRIVACY.md)
