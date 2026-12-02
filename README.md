@@ -87,3 +87,13 @@ Outputs `dist\BillionArcade-Setup-<version>.exe` and `dist\BillionArcade-Setup.e
 - **Korean README:** [README.ko.md](README.ko.md)
 - **Game & Portal Guides:** [GAME_DEV_GUIDE.md](GAME_DEV_GUIDE.md) · [PORTAL_DEV_GUIDE.md](PORTAL_DEV_GUIDE.md) · [docs/MCP_GUIDE.md](docs/MCP_GUIDE.md) · [docs/TUNNEL_PROVIDERS.md](docs/TUNNEL_PROVIDERS.md)
 - **License & Notices:** **MIT License** (commercial use allowed — see [LICENSE](LICENSE)) · [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · [SECURITY.md](SECURITY.md) · [PRIVACY.md](PRIVACY.md)
+
+---
+
+## Support (Optional)
+
+BillionArcade is free and open-source under the MIT License. If you find it useful and would like to support ongoing development, voluntary donations are always appreciated:
+
+- **Solana (SOL):** `3VdRemV8svZY9nW2aYDYzcYhWLk7QagDauGnKx2jRVhH`
+- **Ethereum (ETH):** `0x99999999237697756C8f7933A7c849F267ee7349`
+- **BNB Smart Chain (BNB):** `0x99999999237697756C8f7933A7c849F267ee7349`

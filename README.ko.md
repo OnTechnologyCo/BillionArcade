@@ -128,3 +128,13 @@ Windows 기본 .NET Framework 컴파일러(`csc.exe`), Node.js(24+), Go(터널 �
 ## SSHTunnel 외부 접속
 
 트레이 **SSHTunnel 외부 접속 설정 / Tunnel** 또는 관리자 **터널 연결 설정**을 엽니다. 서버 PC에서 관리자 로그인 후 중계 SSH 주소·계정·인증키·호스트 지문을 입력하고 터널 사용을 저장하세요. 기본은 비활성입니다. 게임 및 선택한 회원 서비스를 각각 별도 HTTPS 주소로 연결하며 게임 주소의 /mcp를 공개하고 회원용 터널에서 로그인 승인을 처리합니다. 관리자 설정 화면은 자동 공개하지 않습니다. 발급 주소는 트레이 열기/복사와 회원 링크에 즉시 반영됩니다. 원래 publicUrl 설정은 변경하지 않습니다. [상세 설정·보존·검증](docs/SSHTUNNEL.md).
+
+---
+
+## 후원 안내 (선택)
+
+BillionArcade는 MIT 라이선스로 무료 공개되는 오픈소스 프로젝트입니다. 프로젝트가 도움이 되셨다면 아래 지갑 주소로 자율 후원해 주실 수 있습니다.
+
+- **Solana (SOL):** `3VdRemV8svZY9nW2aYDYzcYhWLk7QagDauGnKx2jRVhH`
+- **Ethereum (ETH):** `0x99999999237697756C8f7933A7c849F267ee7349`
+- **BNB Smart Chain (BNB):** `0x99999999237697756C8f7933A7c849F267ee7349`
