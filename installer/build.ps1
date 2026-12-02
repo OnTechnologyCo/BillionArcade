@@ -64,7 +64,7 @@ if (-not (Test-Path (Join-Path $Dist 'runtime\ArcadeHttps.exe'))) { throw 'HTTPS
 # ---------- 1. 설치 데이터 모으기 ----------
 Write-Host '설치 데이터 모으는 중…'
 foreach ($f in 'server.js', 'README.md', 'GAME_DEV_GUIDE.md', 'AGENTS.md', 'CLAUDE.md', 'MANUAL.html', 'LICENSING_POLICY.md', 'PORTAL_DEV_GUIDE.md', 'PLATFORM_GUIDE.md', 'GEMINI.md', 'config.example.json') { Copy-Item (Join-Path $Games $f) $Stage }
-foreach ($f in 'README.en.md','LICENSE','THIRD_PARTY_NOTICES.md','SECURITY.md','PRIVACY.md','CONTRIBUTING.md','public-release.json') { if (Test-Path (Join-Path $Games $f)) { Copy-Item (Join-Path $Games $f) $Stage } }
+foreach ($f in 'README.ko.md','LICENSE','THIRD_PARTY_NOTICES.md','SECURITY.md','PRIVACY.md','CONTRIBUTING.md','public-release.json') { if (Test-Path (Join-Path $Games $f)) { Copy-Item (Join-Path $Games $f) $Stage } }
 if (Test-Path (Join-Path $Games 'docs')) { Copy-Item (Join-Path $Games 'docs') $Stage -Recurse }
 if (Test-Path (Join-Path $Games 'manual')) { Copy-Item (Join-Path $Games 'manual') $Stage -Recurse }
 Copy-Item (Join-Path $Games 'hub') $Stage -Recurse
